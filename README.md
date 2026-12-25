@@ -2,6 +2,33 @@
 
 but (lowercase) stands for backup util and is a simple tool for creating backups of directories (with eventually more features).
 
+## Usage
+
+Inasmuch as `but` is an interactive CLI, there's not much of a need to memorize any commands;
+when you run `but`, you'll be prompted for a command like this:
+
+```
+but backup util
+
+[1] list
+[2] help
+[3] exit
+[4] new backup
+[5] delete backup
+
+> 
+```
+
+Notwithstanding, here's an explanation of the commands anyways:
+
+`new backup` -> this creates a new backup, which can be found in the `~/but/backups` directory.
+
+`delete backup` -> delete a backup (you'll be asked which specific backup to delete).
+
+`list` -> list all backups
+
+# Contributing
+
 ## Commit message style
 
 Commit messages must follow this format:
