@@ -19,7 +19,7 @@ but backup util
 > 
 ```
 
-Notwithstanding, here's an explanation of the commands:
+Notwithstanding, here's an explanation of the commands anyways:
 
 `new backup` -> this creates a new backup, which can be found in the `~/but/backups` directory.
 
